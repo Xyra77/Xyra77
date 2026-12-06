@@ -3,7 +3,7 @@ width="430"
 height="118"
 viewBox="0 0 430 118"
 role="img"
-aria-label="Top programming language this month: No activity yet">
+aria-label="Top programming language this month: TypeScript">
 
 <rect
 x="1"
@@ -39,7 +39,7 @@ font-family="'Courier New',Consolas,monospace"
 font-size="14"
 font-weight="700"
 fill="#ffe14d">
-NO ACT
+TS
 </text>
 
 <text
@@ -49,7 +49,7 @@ font-family="'Courier New',Consolas,monospace"
 font-size="20"
 font-weight="700"
 fill="#eafcff">
-No activity yet
+TypeScript
 </text>
 
 <rect x="112" y="86" width="34" height="10" fill="#ff4fd8"/>
@@ -68,7 +68,7 @@ font-family="'Courier New',Consolas,monospace"
 font-size="12"
 letter-spacing="1"
 fill="#6a7aa0">
-0 CHANGED LINES THIS MONTH
+7,254 CHANGED LINES THIS MONTH
 </text>
 
 </svg>
